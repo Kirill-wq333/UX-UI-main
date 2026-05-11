@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Урок по UX/UI дизайну</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+<link rel="icon" href="img/favicon.png" type="image/png"/>
+<link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+<div id="progress-bar"></div>
+
+<nav id="navbar">
+  <ul class="nav-links">
+    <li><a href="#what">Основы</a></li>
+    <li><span class="nav-dot">·</span></li>
+    <li><a href="#video-section">Видеоурок</a></li>
+    <li><span class="nav-dot">·</span></li>
+    <li><a href="#principles">Принципы</a></li>
+    <li><span class="nav-dot">·</span></li>``
+    <li><a href="#game-section">Игра</a></li>
+  </ul>
+  <button class="burger" id="burger" aria-label="Меню" aria-expanded="false" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="mobile-menu" id="mobile-menu">
+    <button class="mobile-menu-close" onclick="closeMenu()" aria-label="Закрыть меню">
+      <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+        <line x1="2" y1="2" x2="16" y2="16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="16" y1="2" x2="2" y2="16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+    </button>
+    <a href="#what" onclick="closeMenu()">Основы</a>
+    <a href="#video-section" onclick="closeMenu()">Видеоурок</a>
+    <a href="#principles" onclick="closeMenu()">Принципы</a>
+    <a href="#game-section" onclick="closeMenu()">Игра</a>
+  </div>
+</nav>
+
+<section id="hero">
+  <video class="hero-video" autoplay muted loop playsinline preload="auto">
+    <source src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260325_120549_0cd82c36-56b3-4dd9-b190-069cfc3a623f.mp4" type="video/mp4"/>
+  </video>
+  <div class="hero-overlay"></div>
+  <div class="hero-fade-top"></div>
+  <div class="hero-fade-bottom"></div>
+  <div class="hero-content reveal">
+    <h1 class="hero-h1">Урок по<br/><span class="accent-serif">UX/UI.</span></h1>
+    <p class="hero-sub">От идеи до интерфейса — за 15 минут.<br/>Разберём как устроены продукты, которые хочется использовать.</p>
+    <div class="hero-btns">
+      <a href="#what" class="btn btn-accent">Начать урок</a>
+      <a href="#video-section" class="btn btn-glass">Смотреть видео</a>
+    </div>
+  </div>
+  <div class="scroll-cue">
+    <span class="scroll-label">Скролл</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<section id="what">
+  <div class="section-inner">
+    <p class="what-quote reveal">"Дизайн — это не то, как вещь выглядит.<br/>Это то, как она <span class="accent">работает.</span>"</p>
+    <div class="concept-row">
+      <div class="ccard reveal" style="--delay:.05s">
+        <div class="cnum">01</div>
+        <h3>UX — <span class="accent-serif-sm">опыт</span></h3>
+        <p>User Experience. То что чувствует пользователь — удобно ли, понятно ли, хочется ли вернуться.</p>
+        <span class="ctag">User Experience</span>
+      </div>
+      <div class="ccard reveal" style="--delay:.12s">
+        <div class="cnum">02</div>
+        <h3>UI — <span class="accent-serif-sm">интерфейс</span></h3>
+        <p>User Interface. Визуальный слой: кнопки, типографика, цвета, отступы. Всё что видно и ощущается.</p>
+        <span class="ctag">User Interface</span>
+      </div>
+      <div class="ccard reveal" style="--delay:.19s">
+        <div class="cnum">03</div>
+        <h3>UX/UI <span class="accent-serif-sm">вместе</span></h3>
+        <p>Один без другого не работает. Хороший UX + сильный UI = продукт, которым пользуются с удовольствием.</p>
+        <span class="ctag">Синтез</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="video-section">
+  <video id="vsection-bg" class="bg-video" autoplay muted loop playsinline preload="auto"></video>
+  <div class="bg-fade-top"></div>
+  <div class="bg-fade-bottom"></div>
+  <div class="section-inner rel">
+    <div class="section-head reveal">
+      <h2>Видеоурок по <span class="accent-serif-sm">UX/UI</span></h2>
+      <p class="section-sub">Смотри, как принципы работают на практике — с реальными примерами и разбором ошибок.</p>
+    </div>
+    <div class="vframe reveal" id="video-wrapper">
+      <a href="https://www.youtube.com/watch?v=1pW_sk-2y40&t=6s" target="_blank" rel="noopener noreferrer" class="yt-card" aria-label="Смотреть видеоурок на YouTube">
+        <img src="https://i.ytimg.com/vi/1pW_sk-2y40/maxresdefault.jpg" alt="Видеоурок по UX/UI" class="yt-thumb" onerror="this.src='https://i.ytimg.com/vi/1pW_sk-2y40/hqdefault.jpg'"/>
+        <div class="yt-overlay"></div>
+        <div class="yt-play">
+          <svg viewBox="0 0 68 48" width="68" height="48">
+            <path d="M66.5 7.7c-.8-2.9-3-5.2-5.9-6C55.8 0 34 0 34 0S12.2 0 7.4 1.7c-2.9.8-5.1 3.1-5.9 6C0 12.6 0 24 0 24s0 11.4 1.5 16.3c.8 2.9 3 5.2 5.9 6C12.2 48 34 48 34 48s21.8 0 26.6-1.7c2.9-.8 5.1-3.1 5.9-6C68 35.4 68 24 68 24s0-11.4-1.5-16.3z" fill="#ff0000"/>
+            <path d="M27 34l18-10-18-10v20z" fill="#fff"/>
+          </svg>
+        </div>
+        <span class="yt-label">Смотреть на YouTube</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="principles">
+  <video id="principles-bg" class="bg-video" autoplay muted loop playsinline preload="auto">
+    <source src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260325_094440_a3592600-bd1e-49e5-9bce-a73662061d83.mp4" type="video/mp4"/>
+  </video>
+  <div class="bg-fade-top"></div>
+  <div class="bg-fade-bottom"></div>
+  <div class="section-inner rel">
+    <div class="word-reveal-wrap" id="word-reveal">
+      <p class="word-reveal-text">UX/UI — это не стиль и не тренд. Это система, где каждый цвет, каждый отступ и каждая кнопка существуют ради пользователя. Хороший дизайн невидим. Плохой — сразу заметен.</p>
+    </div>
+    <div class="pinner">
+      <div class="pleft reveal">
+        <h2>Ключевые <span class="accent-serif-sm">принципы</span></h2>
+        <p class="section-sub" style="max-width:360px">Четыре правила, которые делают любой интерфейс лучше — запомни и применяй сразу.</p>
+        <a href="#game-section" class="btn btn-accent">Проверить себя</a>
+      </div>
+      <div class="plist">
+        <div class="pitem reveal" style="--delay:.07s">
+          <span class="pn">01</span>
+          <div class="pitem-body">
+            <strong>Иерархия</strong>
+            <span>Важное выделяется размером и контрастом. Взгляд сразу знает, куда смотреть первым.</span>
+          </div>
+        </div>
+        <div class="pitem reveal" style="--delay:.14s">
+          <span class="pn">02</span>
+          <div class="pitem-body">
+            <strong>Читаемость</strong>
+            <span>Текст всегда читается на любом фоне. Контраст не менее 4.5:1 — это обязательство.</span>
+          </div>
+        </div>
+        <div class="pitem reveal" style="--delay:.21s">
+          <span class="pn">03</span>
+          <div class="pitem-body">
+            <strong>Консистентность</strong>
+            <span>Единый визуальный язык по всему интерфейсу. Одинаковые кнопки, отступы, радиусы везде.</span>
+          </div>
+        </div>
+        <div class="pitem reveal" style="--delay:.28s">
+          <span class="pn">04</span>
+          <div class="pitem-body">
+            <strong>Обратная связь</strong>
+            <span>Каждое действие имеет реакцию. Hover, анимация, сообщение — пользователь всегда знает что происходит.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+<section id="game-section">
+  <video class="bg-video" autoplay muted loop playsinline preload="auto">
+    <source src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260307_083826_e938b29f-a43a-41ec-a153-3d4730578ab8.mp4" type="video/mp4"/>
+  </video>
+  <div class="bg-fade-top"></div>
+  <div class="bg-fade-bottom"></div>
+  <div class="section-inner rel">
+    <div class="gintro reveal">
+      <h2>Найди <span class="accent-serif-sm">ошибку.</span></h2>
+      <p class="section-sub" style="max-width:480px;margin:0 auto">7 раундов. Реальные интерфейсы — хорошие и плохие. Отвечай быстрее — зарабатывай больше очков.</p>
+    </div>
+      <div class="game-start" id="game-start">
+        <div class="game-start-icon">▶</div>
+        <p class="game-start-sub">7 раундов · таймер · очки за скорость</p>
+        <button class="btn btn-accent" onclick="startGame()">Начать игру</button>
+      </div>
+    <div class="gwrap reveal" id="game-wrap" style="display:none">
+      <div class="ghud">
+        <div class="ghud-cell">
+          <span class="glabel">Очки</span>
+          <div class="gscore" id="score-display">0</div>
+        </div>
+        <div class="ghud-center">
+          <div class="gdots" id="gdots">
+            <div class="gdot active"></div><div class="gdot"></div><div class="gdot"></div>
+            <div class="gdot"></div><div class="gdot"></div><div class="gdot"></div><div class="gdot"></div>
+          </div>
+          <div class="gtimer-wrap"><div class="gtimer-bar" id="timer-bar"></div></div>
+        </div>
+        <div class="ghud-cell" style="text-align:right">
+          <span class="glabel">Серия</span>
+          <div class="gscore" id="streak-display">×0</div>
+        </div>
+      </div>
+      <div class="gcard" id="game-card">
+        <div id="game-playing">
+          <div class="gcard-header">
+            <span class="gcategory" id="game-category">—</span>
+            <p class="gques" id="game-ques">Оцени интерфейс:</p>
+          </div>
+          <div class="gprev" id="ui-preview"></div>
+          <div class="gfoot">
+            <div class="gpoints-hint" id="points-hint"></div>
+            <div class="gchoices">
+              <button class="gchoice gchoice-good" id="btn-good" onclick="pick(true)">
+                <span class="gchoice-icon">✓</span>
+                <span class="gchoice-text">Хороший UI</span>
+              </button>
+              <button class="gchoice gchoice-bad" id="btn-bad" onclick="pick(false)">
+                <span class="gchoice-icon">✗</span>
+                <span class="gchoice-text">Плохой UI</span>
+              </button>
+            </div>
+            <div class="gfb" id="game-fb"></div>
+            <div class="gfb-points" id="game-points" style="display:none"></div>
+            <button class="btn btn-accent gnext" id="next-btn" onclick="nextRound()" style="display:none">Следующий <span style="opacity:.7">→</span></button>
+          </div>
+        </div>
+        <div class="gresult" id="game-result" style="display:none">
+          <div class="gresult-stars" id="result-stars"></div>
+          <div class="rbig" id="final-score">0</div>
+          <p class="rbig-label">очков</p>
+          <div class="gresult-accuracy" id="result-accuracy"></div>
+          <p class="rmsg" id="result-msg"></p>
+          <div class="gresult-breakdown" id="result-breakdown"></div>
+          <button class="btn btn-accent" onclick="restartGame()" style="margin-top:2rem">Сыграть снова</button>
+        </div>
+      </div>
+      <div class="score-popup" id="score-popup"></div>
+    </div>
+  </div>
+</section>
+
+<section id="conclusion">
+  <div class="conclusion-video-wrap reveal">
+    <video class="conclusion-video" autoplay muted loop playsinline preload="auto">
+      <source src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260325_132944_a0d124bb-eaa1-4082-aa30-2310efb42b4b.mp4" type="video/mp4"/>
+    </video>
+  </div>
+  <div class="cinner" style="position:relative;z-index:2">
+    <h2 class="reveal" style="--delay:.07s">Какой же <span class="accent-serif-sm">вывод</span></h2>
+    <p class="reveal" style="--delay:.14s">За 15 минут ты разобрался, чем UX отличается от UI, и почему одно без другого не работает. Ты узнал четыре принципа, которые лежат в основе любого хорошего интерфейса — иерархию, читаемость, консистентность и обратную связь. И проверил себя в игре, где настоящие ошибки дизайна оказались очевиднее, чем кажется на первый взгляд. Дизайн — это навык. Он растёт с каждым экраном, который ты разберёшь или создашь сам.</p>
+  </div>
+</section>
+
+<footer>
+  <p>Made by AI Workflow specialist Aleksey Velichko</p>
+  <a href="https://web.telegram.org/k/#@designalekseyy" target="_blank" rel="noopener noreferrer" class="tg-btn">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+      <path d="M21.946 4.231L18.838 19.36c-.236 1.044-.85 1.305-1.72.812l-4.748-3.496-2.291 2.203c-.253.254-.465.465-.954.465l.34-4.813 8.746-7.9c.38-.339-.083-.527-.59-.188L6.077 14.85l-4.678-1.463c-1.017-.318-1.034-1.017.213-1.504L20.675 2.74c.848-.315 1.59.19 1.271 1.491z" fill="#29B6F6"/>
+    </svg>
+    Telegram
+  </a>
+</footer>
+
+<script src="scripts.js"></script>
+</body>
+</html>
